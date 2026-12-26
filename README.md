@@ -64,3 +64,4 @@ uv run ruff check src tests scripts
 uv run python scripts/lesson2_accuracy_trap.py
 uv run python scripts/lesson3_model_benchmark.py
 uv run python scripts/lesson4_tune_calibrate_explain.py
+```
